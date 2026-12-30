@@ -18,6 +18,8 @@
   <img alt="14 public repositories, 111 contributions this year, 2 live demos, sunset gold theme" src="assets/status-dark.svg" width="100%">
 </picture>
 
+<code>
+
 <p><strong>samdatoy-dev</strong> · I build mobile apps and web projects in Kotlin, Dart with Flutter, Java, PHP, HTML, and CSS.</p>
 
 <p>
@@ -26,6 +28,8 @@
   <a href="https://aichiiii.github.io/SignUp-and-Login-Lab1/">auth lab demo</a> ·
   <a href="https://github.com/Aichiiii/ComponentKit">componentkit</a>
 </p>
+
+</code>
 
 <img alt="" src="assets/divider.svg" width="100%">
 
