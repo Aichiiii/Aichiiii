@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.png">
-  <img alt="Pixel sunflower sunset banner framed in sunset gold" src="assets/hero-dark.png" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-clean-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-clean-light.png">
+  <img alt="Clean pixel sunflower sunset banner framed in sunset gold" src="assets/hero-clean-dark.png" width="100%">
 </picture>
 
 <br>
