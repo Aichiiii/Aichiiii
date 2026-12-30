@@ -3,19 +3,19 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.png">
-  <img alt="Pixel art sunflower sunset banner for Aichiiii (samdatoy-dev)" src="assets/hero-dark.png" width="100%">
+  <img alt="Warm portrait banner with the face blurred for privacy and framed in sunset gold" src="assets/hero-dark.png" width="100%">
 </picture>
 
-<br><br>
+<br>
 
 <code>$ whoami · Aichiiii</code>
 
-<br><br>
+<br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/status-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/status-light.svg">
-  <img alt="14 public repositories, 111 contributions this year, 2 live demos, sunset gold theme" src="assets/status-dark.svg" width="84%">
+  <img alt="14 public repositories, 111 contributions this year, 2 live demos, sunset gold theme" src="assets/status-dark.svg" width="100%">
 </picture>
 
 <p><strong>samdatoy-dev</strong> · I build mobile apps and web projects in Kotlin, Dart with Flutter, Java, PHP, HTML, and CSS.</p>
@@ -29,7 +29,7 @@
 
 <img alt="" src="assets/divider.svg" width="100%">
 
-## Selected repositories
+<code>SELECTED REPOSITORIES</code>
 
 <p align="center">
   <a href="https://github.com/Aichiiii/ComponentKit">
@@ -86,7 +86,7 @@
 
 <img alt="" src="assets/divider.svg" width="100%">
 
-## Current stack
+<code>CURRENT STACK</code>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
@@ -94,7 +94,7 @@
   <img alt="Current stack: Kotlin, Dart and Flutter, Java, PHP, HTML, and CSS" src="assets/stack-dark.svg" width="100%">
 </picture>
 
-<br><br>
+<br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/contrib-dark.svg">
