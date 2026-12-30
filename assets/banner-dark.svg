@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-labelledby="title desc">
+  <title id="title">Aichiiii GitHub Profile Banner</title>
+  <desc id="desc">Sunset gold horizon banner in warm obsidian, amber, and molten gold for Aichiiii (samdatoy-dev).</desc>
+  <defs>
+    <clipPath id="frame">
+      <rect width="1200" height="340" rx="14"/>
+    </clipPath>
+    <clipPath id="sunClip">
+      <circle cx="942" cy="196" r="92"/>
+    </clipPath>
+    <linearGradient id="skyBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f0a09"/>
+      <stop offset="48%" stop-color="#1d100c"/>
+      <stop offset="82%" stop-color="#3c170d"/>
+      <stop offset="100%" stop-color="#5c200e"/>
+    </linearGradient>
+    <radialGradient id="sunHalo" cx="78.5%" cy="57.6%" r="48%">
+      <stop offset="0%" stop-color="#fef08a" stop-opacity="0.88"/>
+      <stop offset="22%" stop-color="#f59e0b" stop-opacity="0.52"/>
+      <stop offset="52%" stop-color="#ea580c" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#ea580c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sunDisc" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fffbeb"/>
+      <stop offset="28%" stop-color="#fde047"/>
+      <stop offset="68%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#dc2626"/>
+    </linearGradient>
+    <linearGradient id="ridgeFar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1b0f0b" stop-opacity="0.85"/>
+      <stop offset="65%" stop-color="#3f190d" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#59210f" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="ridgeMid" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#160c09"/>
+      <stop offset="100%" stop-color="#2c130c"/>
+    </linearGradient>
+    <linearGradient id="accentRule" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="55%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#ea580c" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="duskGrid" width="32" height="32" patternUnits="userSpaceOnUse" patternTransform="rotate(-12)">
+      <line x1="0" y1="0" x2="0" y2="32" stroke="#fbbf24" stroke-opacity="0.032" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="340" fill="url(#skyBg)"/>
+    <rect width="1200" height="340" fill="url(#duskGrid)"/>
+    <rect width="1200" height="340" fill="url(#sunHalo)"/>
+
+    <circle cx="942" cy="196" r="146" fill="none" stroke="#fde047" stroke-opacity="0.12" stroke-width="1" stroke-dasharray="4 10"/>
+    <circle cx="942" cy="196" r="118" fill="none" stroke="#fbbf24" stroke-opacity="0.2" stroke-width="1"/>
+    <line x1="740" y1="196" x2="1144" y2="196" stroke="#fde68a" stroke-opacity="0.14" stroke-width="1"/>
+    <line x1="942" y1="28" x2="942" y2="320" stroke="#fde68a" stroke-opacity="0.12" stroke-width="1"/>
+
+    <g clip-path="url(#sunClip)">
+      <circle cx="942" cy="196" r="92" fill="url(#sunDisc)"/>
+      <rect x="840" y="210" width="204" height="3.5" fill="#7c2d12" fill-opacity="0.45"/>
+      <rect x="840" y="226" width="204" height="5" fill="#5c1e0c" fill-opacity="0.62"/>
+      <rect x="840" y="244" width="204" height="7" fill="#431407" fill-opacity="0.78"/>
+    </g>
+
+    <path d="M 0 258 Q 250 226 520 252 T 1200 218 L 1200 340 L 0 340 Z" fill="url(#ridgeFar)"/>
+    <path d="M 0 284 Q 340 264 700 282 T 1200 254 L 1200 340 L 0 340 Z" fill="url(#ridgeMid)"/>
+    <path d="M 0 308 Q 420 295 820 308 T 1200 290 L 1200 340 L 0 340 Z" fill="#0d0807"/>
+
+    <rect x="854" y="286" width="176" height="2" rx="1" fill="#fde047" fill-opacity="0.72"/>
+    <rect x="886" y="298" width="112" height="1.75" rx="0.875" fill="#fbbf24" fill-opacity="0.48"/>
+    <rect x="912" y="310" width="60" height="1.5" rx="0.75" fill="#f59e0b" fill-opacity="0.32"/>
+
+    <polygon points="68,78 74,84 68,90 62,84" fill="#fbbf24"/>
+    <text x="86" y="89" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="3" fill="#fcd34d">GOLDEN HOUR // GITHUB PROFILE</text>
+
+    <text x="62" y="168" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="76" font-weight="800" letter-spacing="-2" fill="#fffbeb">Aichiiii</text>
+    <text x="65" y="208" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20" font-weight="500" letter-spacing="0.4" fill="#fde68a">samdatoy-dev</text>
+
+    <rect x="64" y="230" width="280" height="3" rx="1.5" fill="url(#accentRule)"/>
+    <text x="64" y="266" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="2" fill="#e7cfa6">KOTLIN  ·  DART  ·  JAVA  ·  PHP  ·  HTML  ·  CSS</text>
+
+    <rect x="0.75" y="0.75" width="1198.5" height="338.5" rx="13.25" fill="none" stroke="#f59e0b" stroke-opacity="0.3" stroke-width="1.5"/>
+  </g>
+</svg>
