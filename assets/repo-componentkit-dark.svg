@@ -13,7 +13,7 @@
       <rect x="27" y="26" width="10" height="18" fill="#120b07"/>
       <rect x="30" y="46" width="4" height="2" fill="#fde047"/>
   <text x="64" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18" font-weight="700" fill="#fffbeb">ComponentKit</text>
-  <text x="64" y="64" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="500" fill="#e7cfa6">Android Kotlin component project</text>
+  <text x="64" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="500" fill="#e7cfa6">Android Kotlin component project</text>
   <rect x="16" y="84" width="84" height="24" fill="#2a180e" stroke="#f59e0b" stroke-opacity="0.35" stroke-width="1"/>
   <text x="58" y="100" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8" fill="#fde047">KOTLIN</text>
   <text x="560" y="100" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="0.8" fill="#d6b48a">ANDROID GRADLE</text>

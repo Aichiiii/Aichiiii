@@ -16,7 +16,7 @@
       <rect x="24" y="28" width="16" height="16" fill="#f59e0b"/>
       <rect x="28" y="32" width="8" height="8" fill="#78350f"/>
   <text x="64" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18" font-weight="700" fill="#fffbeb">SignUp-and-Login-Lab1</text>
-  <text x="64" y="64" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="500" fill="#e7cfa6">Flutter auth flow lab with hosted web demo</text>
+  <text x="64" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="500" fill="#e7cfa6">Flutter auth flow lab with hosted web demo</text>
   <rect x="16" y="84" width="84" height="24" fill="#2a180e" stroke="#f59e0b" stroke-opacity="0.35" stroke-width="1"/>
   <text x="58" y="100" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8" fill="#fde047">DART</text>
   <text x="560" y="100" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="0.8" fill="#fde047">PAGES LIVE</text>

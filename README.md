@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.png">
-  <img alt="Warm portrait banner with the face blurred for privacy and framed in sunset gold" src="assets/hero-dark.png" width="100%">
+  <img alt="Pixel sunflower sunset banner framed in sunset gold" src="assets/hero-dark.png" width="100%">
 </picture>
 
 <br>
